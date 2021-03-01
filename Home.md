@@ -1,7 +1,5 @@
 # Contenidos
 
-* CV
-
 Por hacer:
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
@@ -12,5 +10,3 @@ Por hacer:
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
 
-## CV
-## HOLA
