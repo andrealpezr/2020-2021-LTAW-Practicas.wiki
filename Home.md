@@ -48,10 +48,12 @@ Puedes saber más datos sobre mí en mi [linkedin](https://www.linkedin.com/in/a
 
 ## Descripción técnica del equipo utilizado
 El PC con el que se han realizado las prácticas tiene las siguientes características:
-  * **Fabricante**: ASUSTek Computer Inc.
-  * **Procesador**: Intel(R) Core(TM) i-2450M CPU @ 2.50GHz 2.5GHz
-  * **RAM:** 12 GB
-  * **Tipo de sistema:** Sistema operativo de 64 bits
+| Fabricante | Procesador | RAM | Tipo de sistema |
+| ------------|-------------| -----|-------------|
+| ASUSTek Computer Inc| Intel(R) Core(TM) i-2450M CPU @ 2.50GHz 2.5GHz | 12 GB | Sistema operativo de 64 bits |
+
+
+
 
 ## Enlaces
 * Wiki del profesor: [Juan Gonzalez](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
