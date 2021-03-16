@@ -1,11 +1,12 @@
 ![PortadaWiki](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/raw/main/P0/fondoNea.gif)
 
 # Índice de Contenidos
-* Breve currículum
-  * Datos personales
+* Breve Currículum
+  * Datos Personales
   * Educación 
   * Idiomas
   * Informática
+  * Redes Sociales
 
 * Descripción técnica del equipo utilizado
   * Fabricante
@@ -42,6 +43,8 @@
 * Programación lenguaje HTML
 * Programación lenguaje CSS
 
+### Redes Sociales
+Puedes saber más sobre mi en mi [linkedin](https://www.linkedin.com/in/andrea-l%C3%B3pez-553431116/)
 
 ## Descripción técnica del equipo utilizado
 El PC con el que se han realizado las prácticas tiene las siguientes características:
