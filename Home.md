@@ -26,14 +26,14 @@
 ### Experiencia laboral
 
 
-# Descripción técnica del equipo utilizado
+## Descripción técnica del equipo utilizado
 
 
-# Enlaces
+## Enlaces
 
 
 
-# Licencia
+## Licencia
 
 
 Por hacer:
