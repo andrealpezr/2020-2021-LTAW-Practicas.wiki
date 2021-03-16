@@ -66,6 +66,8 @@ El PC con el que se han realizado las prácticas tiene las siguientes caracterí
 ## Licencia
 
 
-* Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
+* Licencia: 
+* Esta licencia permite que otros puedan descargar cosas de mi página web y compartirlas, siempre que se reconozca su autoría, pero no se pueden cambiar de ninguna manera ni se pueden utilizar comercialmente*
+
 
 
