@@ -2,17 +2,17 @@
 
 # Índice de Contenidos
 * [Breve Currículum](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki#breve-curr%C3%ADculum)
- * Datos Personales
- * Educación 
- * Idiomas
- * Informática
- * Redes Sociales
+  * Datos Personales
+  * Educación 
+  * Idiomas
+  * Informática
+  * Redes Sociales
 
 * [Descripción técnica del equipo utilizado](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki#descripci%C3%B3n-t%C3%A9cnica-del-equipo-utilizado)
- * Fabricante
- * Procesador
- * RAM
- * Tipo de sistema
+  * Fabricante
+  * Procesador
+  * RAM
+  * Tipo de sistema
  
 * [Enlaces](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki#enlaces)
 
@@ -54,15 +54,15 @@ El PC con el que se han realizado las prácticas tiene las siguientes caracterí
   * Tipo de sistema: Sistema operativo de 64 bits
 
 ## Enlaces
+* Wiki del profesor: [Juan Gonzalez](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
 
+* Github de [Andrea López Recio](https://github.com/andrealpezr/2020-2021-LTAW-Practicas)
 
 
 ## Licencia
 
 
 Por hacer:
-
-* Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal.
 
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
