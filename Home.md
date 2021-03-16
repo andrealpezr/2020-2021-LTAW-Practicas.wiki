@@ -5,10 +5,19 @@
 * [Práctica 2: Interacción cliente-servidor](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/tree/main/P2)
 * [Práctica 3](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/tree/main/P3)
 * [Práctica 4](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/tree/main/P4)
-* [Práctica 5](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/tree/main/P5)
+* [Práctica 5](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/tree/main/P5)  
 
-# Currículum
 
+# Breve currículum
+
+## Perfil
+* Nombre y apellidos: Andrea López Recio
+* Fecha de nacimiento: 29/04/1997
+
+
+## Educación
+
+## Experiencia laboral
 
 
 # Descripción técnica del equipo utilizado
