@@ -48,21 +48,21 @@ Puedes saber más datos sobre mí en mi [linkedin](https://www.linkedin.com/in/a
 
 ## Descripción técnica del equipo utilizado
 El PC con el que se han realizado las prácticas tiene las siguientes características:
-  * Fabricante: ASUSTek Computer Inc.
-  * Procesador: Intel(R) Core(TM) i-2450M CPU @ 2.50GHz 2.5GHz
-  * RAM: 12 GB
-  * Tipo de sistema: Sistema operativo de 64 bits
+  * **Fabricante**: ASUSTek Computer Inc.
+  * **Procesador**: Intel(R) Core(TM) i-2450M CPU @ 2.50GHz 2.5GHz
+  * **RAM:** 12 GB
+  * **Tipo de sistema:** Sistema operativo de 64 bits
 
 ## Enlaces
 * Wiki del profesor: [Juan Gonzalez](https://github.com/myTeachingURJC/2020-2021-LTAW/wiki)
 
 * Github de [Andrea López Recio](https://github.com/andrealpezr/2020-2021-LTAW-Practicas)
 
+* Github sobre [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet#links)
+
 
 ## Licencia
 
-
-Por hacer:
 
 * Licencia: Para indicar las condiciones de uso del material incluido en la documentación. (Ej. yo en mis documentaciones utilizo la licencia libre CC-By-SA)
 
