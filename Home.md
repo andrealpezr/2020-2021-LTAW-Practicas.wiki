@@ -44,7 +44,7 @@
 * Programación lenguaje CSS
 
 ### Redes Sociales
-Puedes saber más sobre mi en mi [linkedin](https://www.linkedin.com/in/andrea-l%C3%B3pez-553431116/)
+Puedes saber más datos sobre mí en mi [linkedin](https://www.linkedin.com/in/andrea-l%C3%B3pez-553431116/)
 
 ## Descripción técnica del equipo utilizado
 El PC con el que se han realizado las prácticas tiene las siguientes características:
