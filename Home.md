@@ -7,10 +7,14 @@
   * Idiomas
   * Informática
 
-
 * Descripción técnica del equipo utilizado
-
+  * Fabricante
+  * Procesador
+  * RAM
+  * Tipo de sistema
+ 
 * Enlaces
+
 
 * Licencia
 
@@ -41,6 +45,10 @@
 
 ## Descripción técnica del equipo utilizado
 El PC con el que se han realizado las prácticas tiene las siguientes características:
+  * Fabricante: ASUSTek Computer Inc.
+  * Procesador: Intel(R) Core(TM) i-2450M CPU @ 2.50GHz 2.5GHz
+  * RAM: 12 GB
+  * Tipo de sistema: Sistema operativo de 64 bits
 
 ## Enlaces
 
@@ -50,8 +58,6 @@ El PC con el que se han realizado las prácticas tiene las siguientes caracterí
 
 
 Por hacer:
-
-* Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...
 
 * Enlaces: Recopilación de enlaces externos que consideres importantes, relacionados con la información contenida en esta página principal.
 
