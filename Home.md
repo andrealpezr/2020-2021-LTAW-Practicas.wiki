@@ -23,7 +23,7 @@
 ## Breve currículum
 
 ### Datos personales
-* Nombre y apellidos: Andrea López Recio
+* *Nombre y apellidos:* Andrea López Recio
 * Fecha de nacimiento: 29/04/1997
 
 
