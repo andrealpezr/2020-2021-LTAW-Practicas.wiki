@@ -2,17 +2,17 @@
 
 # Índice de Contenidos
 * [Breve Currículum](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki#breve-curr%C3%ADculum)
-  * Datos Personales
-  * Educación 
-  * Idiomas
-  * Informática
-  * Redes Sociales
+ * Datos Personales
+ * Educación 
+ * Idiomas
+ * Informática
+ * Redes Sociales
 
 * [Descripción técnica del equipo utilizado](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki#descripci%C3%B3n-t%C3%A9cnica-del-equipo-utilizado)
-  * Fabricante
-  * Procesador
-  * RAM
-  * Tipo de sistema
+ * Fabricante
+ * Procesador
+ * RAM
+ * Tipo de sistema
  
 * [Enlaces](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki#enlaces)
 
