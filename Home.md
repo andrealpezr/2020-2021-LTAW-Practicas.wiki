@@ -4,7 +4,6 @@
 * Breve currículum
   * Datos personales
   * Educación 
-  * Experiencia laboral
   * Idiomas
   * Informática
 
@@ -24,18 +23,24 @@
 
 
 ### Educación
-
-### Experiencia laboral
-
+* Ingeniería de Sistemas Audiovisuales y Multimedia
+* Bachillerato de Ciencias Sociales
+* Educación Secundaria
+* Educación Primaria
 
 ### Idiomas
-
+* Inglés B2
+* Español natal
 
 ### Informática
+* Programación lenguaje Python
+* Programación lenguaje Swift
+* Programación lenguaje HTML
+* Programación lenguaje CSS
 
 
 ## Descripción técnica del equipo utilizado
-
+El PC con el que se han realizado las prácticas tiene las siguientes características:
 
 ## Enlaces
 
