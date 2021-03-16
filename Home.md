@@ -6,6 +6,7 @@
   * Educación 
   * Experiencia laboral
   * Idiomas
+  * Informática
 
 
 * Descripción técnica del equipo utilizado
@@ -25,6 +26,12 @@
 ### Educación
 
 ### Experiencia laboral
+
+
+### Idiomas
+
+
+### Informática
 
 
 ## Descripción técnica del equipo utilizado
