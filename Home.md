@@ -5,6 +5,7 @@
   * Datos personales
   * Educación 
   * Experiencia laboral
+  * Idiomas
 
 
 * Descripción técnica del equipo utilizado
