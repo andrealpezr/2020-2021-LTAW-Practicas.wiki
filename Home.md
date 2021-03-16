@@ -1,4 +1,4 @@
-![PortadaWiki](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/raw/main/P0/fondoNea.gif)
+![PortadaWiki](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/raw/main/P0/Wiki/fondoNea.gif)
 
 # Índice de Contenidos
 * [Breve Currículum](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki#breve-curr%C3%ADculum)
@@ -64,7 +64,7 @@ El PC con el que se han realizado las prácticas tiene las siguientes caracterí
 
 
 ## Licencia
-![Licencia](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/blob/main/P0/Licencia.png)
+![Licencia](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/blob/main/P0/Wiki/Licencia.png)
 
 *Esta licencia permite que otros puedan descargar cosas de mi página web y compartirlas, siempre que se reconozca su autoría, pero no se pueden cambiar de ninguna manera ni se pueden utilizar comercialmente. Para cualquier duda acceda al [resumen de la licencia](https://creativecommons.org/licenses/by-nc-nd/4.0/)*
 
