@@ -1,23 +1,23 @@
 ![PortadaWiki](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/raw/main/P0/Wiki/fondoNea.gif)
 
 # Índice de Contenidos
-* [Breve Currículum](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki#breve-curr%C3%ADculum)
+* [Breve Currículum](#breve-curr%C3%ADculum)
   * Datos Personales
   * Educación 
   * Idiomas
   * Informática
   * Redes Sociales
 
-* [Descripción técnica del equipo utilizado](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki#descripci%C3%B3n-t%C3%A9cnica-del-equipo-utilizado)
+* [Descripción técnica del equipo utilizado](#descripci%C3%B3n-t%C3%A9cnica-del-equipo-utilizado)
   * Fabricante
   * Procesador
   * RAM
   * Tipo de sistema
  
-* [Enlaces](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki#enlaces)
+* [Enlaces](#enlaces)
 
 
-* [Licencia](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/wiki#licencia)
+* [Licencia](#licencia)
 
 
 ## Breve currículum
