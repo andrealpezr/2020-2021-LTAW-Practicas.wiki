@@ -1,5 +1,5 @@
 # ÍNDICE DE CONTENIDOS
-* [Puesta en marcha] (#id1)
+* Puesta en marcha 
 * [Funcionamiento] (#id2)
 * [Extras] (#id3)
 
