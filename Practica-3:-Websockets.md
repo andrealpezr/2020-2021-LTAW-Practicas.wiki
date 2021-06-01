@@ -4,26 +4,23 @@
 * [Puesta en marcha](#Puestaenmarcha)
 * [Funcionamiento](#Funcionamiento)
 * [Extras](#Extras)
-*[Dificultades](#Dificultades)
+* [Dificultades](#Dificultades)
 
 
 ## Puesta en marcha  
 
 En primer lugar, asegúrate de tener instalado *node.js* junto con varios paquetes de node: npm i websocket, npm i colors, npm i express y npm i socket.io.  
 
-También en necesario descargar los archivos de la P3 junto con la carpeta *imagénes*.  
+También en necesario descargar los archivos de la P3 que están dentro de la carpeta *Chat*.  
  
-Para iniciar el servidor, hay que ejecutar en la línea de comandos *node tienda.js*, antes de ejecutarlo hay que ver si estamos en la carpeta adecuada (en nuestro caso es la carpeta P1).  
+Para iniciar el servidor, hay que ejecutar en la línea de comandos *node chat-server.js*, antes de ejecutarlo hay que ver si estamos en la carpeta adecuada (en nuestro caso es la carpeta P3/Chat).  
 
 Posteriormente hay que abrir un navegador y poner *localhost:9000* (recomiendo Firefox). 
 
 
 ## Funcionamiento   
 
-La tienda tiene cuatro productos, para saber más información sobre cada uno de ellos hay que seleccionar *más detalles*.  
-De esta manera, se mostrará información sobre el precio del producto, medidas, plazo de entrega, marca, diseñador, descripción del producto y más imágenes con diferentes perspectivas del producto.   
-En cualquier momento podrá volver a la página principal.  
-Si se necesita realizar alguna búsqueda, es necesario hacer login.  
+
 
 
 ## Extras  
