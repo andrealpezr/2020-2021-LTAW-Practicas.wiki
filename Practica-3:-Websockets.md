@@ -19,7 +19,7 @@ Posteriormente hay que abrir un navegador y poner *localhost:9000* (recomiendo F
 
 
 ## Funcionamiento   
-*Al iniciar el chat, el servidor envía un mensaje de bienvenida al usuario y envía otro mensaje al resto de usuarios, informando sobre que otro usuario se ha unido al chat. 
+* Al iniciar el chat, el servidor envía un mensaje de bienvenida al usuario y envía otro mensaje al resto de usuarios, informando sobre que otro usuario se ha unido al chat. 
 * Todos los mensajes que escriban los clientes, el servidor los reenvía indicando el nick del cliente.  
 * Hay unos comandos especiales que se podrán solicitar en todo momento durante el chat, y solo el usuario que los solicite los vera:
    * /help -> Muestra la lista de todos los comando especiales disponibles.
