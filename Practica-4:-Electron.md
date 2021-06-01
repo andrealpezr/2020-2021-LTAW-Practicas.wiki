@@ -21,7 +21,7 @@ Posteriormente hay que abrir un navegador y poner el link de la IP que sale en l
 ## Funcionamiento   
 * Esta práctica se ha implementado sobre la P3.  
 
-* Cuando se ejecuta *npm start* se muestra información sobre: versión de Node, versión de Chrome, versión de Electron, Arqutectura, plataforma, los usuarios conectados, dirección IP a la que conectarse.
+* Cuando se ejecuta *npm start* se muestra información sobre: versión de Node, versión de Chrome, versión de Electron, Arquitectura, plataforma, los usuarios conectados, dirección IP a la que conectarse.
 
 * Por otro lado también se muestran los mensajes entre los diferentes usuarios.  
 
