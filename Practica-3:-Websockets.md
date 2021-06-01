@@ -4,7 +4,7 @@
 * [Puesta en marcha](#Puestaenmarcha)
 * [Funcionamiento](#Funcionamiento)
 * [Extras](#Extras)
-* [Dificultades](#Dificultades)
+
 
 
 ## Puesta en marcha  
@@ -22,19 +22,21 @@ Posteriormente hay que abrir un navegador y poner *localhost:9000* (recomiendo F
 *Al iniciar el chat, el servidor envía un mensaje de bienvenida al usuario y envía otro mensaje al resto de usuarios, informando sobre que otro usuario se ha unido al chat. 
 * Todos los mensajes que escriban los clientes, el servidor los reenvía indicando el nick del cliente.  
 * Hay unos comandos especiales que se podrán solicitar en todo momento durante el chat, y solo el usuario que los solicite los vera:
-   * /help: Muestra la lista de todos los comando especiales disponibles.
-   * /list: Nos dice el número de usuarios conectados.
-   * /hello: El servidor nos devuelve un saludo.
-   * /date: El servidor nos devuelve la fecha y la hora actual.
-Cuando un usuario sale del chat, el servidor envía un mensaje de despedida que indica al grupo que un usuario a salido del chat.
-
-
+   * /help -> Muestra la lista de todos los comando especiales disponibles.
+   * /list -> El número de usuarios conectados.
+   * /hello -> El servidor nos devuelve un saludo.
+   * /date -> El servidor nos devuelve la fecha y la hora actual.
+* El servidor indica a todos los usuarios cuando un usuario se ha salido del chat.  
 
 ## Extras  
-  
-Si el usuario introdujera una dirección no válida en el navegador, se le mostraría la página de error.  
-Además se han controlado los errores que generaba favicon.io.  
+Como mejoras implementadas son:
+* nick: se solicitará el nick nada más entrar al chat. Cuando un usuario mande un mensaje se pondrá su nick junto con el mensaje escrito.  
+* sonidos: se han incorporado sonidos cuando se recibe un mensaje en el chat, he puesto el sonido de las típicas notificaciones de iPhone.  
+* usuario escribiendo: cada vez que un usuario esté escribiendo, se notificará al resto quién está escribiendo en ese momento.  
 
-## Dificultades
-He tenido dificultades en la realización de esta práctica, no se me guardan bien los datos al registrarse el usuario, me lo detecta como error. Además se pueden añadir elementos al carro pero también tuve dificultades.
+*Si el usuario introdujera una dirección no válida en el navegador, se le mostraría la página de error.  
+   
+*Además se han controlado los errores que generaba favicon.io.  
+
+
  
