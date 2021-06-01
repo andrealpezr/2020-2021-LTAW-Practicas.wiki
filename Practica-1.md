@@ -1,8 +1,8 @@
 ![PortadaWiki](https://github.com/andrealpezr/2020-2021-LTAW-Practicas/raw/main/P0/Wiki/fondoNea.gif)
 
 # ÍNDICE DE CONTENIDOS
-* [Puesta en marcha](uesta en marcha)
-* [Funcionamiento] (#Funcionamiento)
+* [Puesta en marcha](#Puesta en marcha)
+* [Funcionamiento](#Funcionamiento)
 * [Extras](#Extras)
 
 
