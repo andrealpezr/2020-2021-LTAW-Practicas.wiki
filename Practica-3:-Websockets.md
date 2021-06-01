@@ -21,7 +21,7 @@ Posteriormente hay que abrir un navegador y poner *localhost:9000* (recomiendo F
 ## Funcionamiento   
 * Al iniciar el chat, el servidor envía un mensaje de bienvenida al usuario y envía otro mensaje al resto de usuarios, informando sobre que otro usuario se ha unido al chat. 
 * Todos los mensajes que escriban los clientes, el servidor los reenvía indicando el nick del cliente.  
-* Hay unos comandos especiales que se podrán solicitar en todo momento durante el chat, y solo el usuario que los solicite los vera:
+* Hay unos comandos especiales que se podrán solicitar en todo momento durante el chat, y solo el usuario que los solicite los verá:
    * /help -> Muestra la lista de todos los comando especiales disponibles.
    * /list -> El número de usuarios conectados.
    * /hello -> El servidor nos devuelve un saludo.
@@ -34,9 +34,9 @@ Como mejoras implementadas son:
 * sonidos: se han incorporado sonidos cuando se recibe un mensaje en el chat, he puesto el sonido de las típicas notificaciones de iPhone.  
 * usuario escribiendo: cada vez que un usuario esté escribiendo, se notificará al resto quién está escribiendo en ese momento.  
 
-*Si el usuario introdujera una dirección no válida en el navegador, se le mostraría la página de error.  
+* Si el usuario introdujera una dirección no válida en el navegador, se le mostraría la página de error.  
    
-*Además se han controlado los errores que generaba favicon.io.  
+* Además se han controlado los errores que generaba favicon.io.  
 
 
  
