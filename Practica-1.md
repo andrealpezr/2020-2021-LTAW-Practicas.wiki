@@ -1,7 +1,7 @@
 # ÍNDICE DE CONTENIDOS
-* [Puesta en marcha](#Puesta en marcha)
-* [Funcionamiento] (#Funcionamiento)
-* [Extras] (#extras)
+* [Puesta en marcha](##Puesta en marcha)
+* [Funcionamiento] (##Funcionamiento)
+* [Extras] (##Extras)
 
 
 ##Puesta en marcha  
