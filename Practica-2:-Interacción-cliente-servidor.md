@@ -10,6 +10,7 @@
 ## Puesta en marcha  
 
 En primer lugar, asegúrate de tener instalado node.js  
+También en necesario descargar los archivos de la P2 junto con la carpeta *imagenes*.  
  
 Para iniciar el servidor, hay que ejecutar en la línea de comandos *node tienda.js*, antes de ejecutarlo hay que ver si estamos en la carpeta adecuada (en nuestro caso es la carpeta P1).  
 
@@ -30,5 +31,5 @@ Si el usuario introdujera una dirección no válida en el navegador, se le mostr
 Además se han controlado los errores que generaba favicon.io.  
 
 ## Dificultades
-He tenido dificultades en la realización de esta práctica, no se me guardan bien los datos al registrarse el usuario.
+He tenido dificultades en la realización de esta práctica, no se me guardan bien los datos al registrarse el usuario, me lo detecta como error. Además se pueden añadir elementos al carro pero también tuve dificultades.
  
