@@ -10,7 +10,7 @@
 ## Puesta en marcha  
 
 En primer lugar, asegúrate de tener instalado node.js  
-También en necesario descargar los archivos de la P2 junto con la carpeta *imagenes*.  
+También en necesario descargar los archivos de la P2 junto con la carpeta *imagénes*.  
  
 Para iniciar el servidor, hay que ejecutar en la línea de comandos *node tienda.js*, antes de ejecutarlo hay que ver si estamos en la carpeta adecuada (en nuestro caso es la carpeta P1).  
 
