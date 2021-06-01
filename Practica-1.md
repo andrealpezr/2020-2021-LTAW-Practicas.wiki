@@ -1,5 +1,5 @@
 # ÍNDICE DE CONTENIDOS
-* Puesta en marca
+* Puesta en marcha
 * Funcionamiento
 * Extras  
 
