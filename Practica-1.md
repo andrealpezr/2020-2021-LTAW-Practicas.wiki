@@ -1,5 +1,5 @@
 # ÍNDICE DE CONTENIDOS
-* Puesta en marcha
+* Puesta en marcha[## Puesta en marcha]
 * Funcionamiento
 * Extras  
 
