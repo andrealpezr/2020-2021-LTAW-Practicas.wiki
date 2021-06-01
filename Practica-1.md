@@ -9,10 +9,10 @@ Posteriormente hay que abrir un navegador y poner *localhost:9000* (recomiendo F
 # Funcionamiento  
 
 La tienda tiene cuatro productos, para saber más información sobre cada uno de ellos hay que seleccionar *más detalles*.  
-De esta manera, se mostrará información sobre el precio del producto, medidas, plazo de entrega, marca, diseñador y descripción del producto.   
+De esta manera, se mostrará información sobre el precio del producto, medidas, plazo de entrega, marca, diseñador, descripción del producto y más imágenes con diferentes perspectivas del producto.   
 En cualquier momento podrá volver a la página principal.
 
 # Extras  
   
 Si el usuario introdujera una dirección no válida en el navegador, se le mostraría la página de error.  
-Además se han controlado los errores que generaba favicon.io.
+Además se han controlado los errores que generaba favicon.io.  
